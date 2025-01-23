@@ -10,4 +10,4 @@
 - https://www.engineersgarage.com/featured-contributions/can-protocol-understanding-the-controller-area-network-protocol/
 
 ### Hardware:
-- https://www.8devices.com/usb2can-adapters
+- https://www.8devices.com/products/korlan
